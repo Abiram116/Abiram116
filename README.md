@@ -30,18 +30,23 @@
 
 <!-- AWS Developer Associate — commented out for now
 <a href="https://www.credly.com/badges/88c9abf6-b877-4149-a5de-5b063144e366">
-  <img src="https://images.credly.com/size/160x160/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" width="130" alt="AWS Developer Associate"/>
+  <img src="https://images.credly.com/size/160x160/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png"
+       width="130"
+       alt="AWS Developer Associate"/>
 </a>
 -->
 
 <a href="https://www.credly.com/badges/aff90264-6f61-494a-b620-d7017c7754ee">
-  <img src="https://images.credly.com/size/160x160/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="130" alt="AWS Cloud Practitioner"/>
+  <img src="https://images.credly.com/size/160x160/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png"
+       width="130"
+       alt="AWS Cloud Practitioner"/>
 </a>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
 
 <a href="https://learn.microsoft.com/api/credentials/share/en-us/Abiram-5681/5D89296CB53B360C?sharingId=63E392C17B2C8A8A">
-  <img src="https://learn.microsoft.com/en-us/media/learn/certifications/azure-ai-fundamentals.png" width="130" alt="Microsoft Certified: Azure AI Fundamentals"/>
+  <img src="https://img.shields.io/badge/Microsoft_Certified-Azure_AI_Fundamentals-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"
+       alt="Microsoft Certified: Azure AI Fundamentals"/>
 </a>
 
 <br><br>
