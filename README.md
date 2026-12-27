@@ -1,167 +1,67 @@
-<div align="center">
+<a href="https://abiram116.github.io"><picture><source media="(max-width: 640px)" srcset="assets/header-phone.svg"><img src="assets/header.svg" width="100%" alt="Sree Abiram Mandava. I build the AI and the app around it. AI Engineer intern at Omaha Technologies, final year of AI and Data Science, in Hyderabad."></picture></a>
 
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/7d484dc9-68a9-4ee6-a767-aea59035c12d" width="500">
+Give me a real problem and I'll build all of it: the AI, the server behind it, and the app on your phone or laptop. I'm open to AI, full-stack and forward deployed roles in 2027.
 
-<br><br>
+<a href="https://abiram116.github.io"><img src="assets/portfolio.svg" height="36" alt="See my portfolio"></a>&nbsp;
+<a href="https://www.linkedin.com/in/sree-abiram-mandava-86b5a528b/"><img src="assets/linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp;
+<a href="mailto:sreeabirammandava@gmail.com"><img src="assets/email.svg" height="36" alt="Email me"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=180&section=header&text=Hi,%20I'm%20Abiram%20👋&fontSize=42&fontColor=e0e0e0&animation=fadeIn" width="100%"/>
+## What I've built
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Final-year+B.Tech+%7C+AI+%26+Data+Science;Research+Intern+%40+IIIT+Hyderabad;Building+Production-grade+AI+Systems;Aspiring+AI+Engineer" alt="Typing SVG" />
-</a>
+<a href="https://github.com/Abiram116/New-Space-Learn"><img src="assets/space-learn.webp" width="100%" alt="Space Learn on a computer and two phones: an answer with its sources, today's cards, and a quiz that explains a wrong answer"></a>
 
-</div>
+**Space Learn** answers from your own notes and names the page. When you miss a question, it works out which idea you mixed up and tells you what to fix next. I made the model of the student, the interface, the phone app and the deployment. It was our capstone, and [Nandhitha](https://github.com/nandhithr6) led search and evaluation.
 
----
+[Use it](https://space-learn.vercel.app) · [Code](https://github.com/Abiram116/New-Space-Learn) · FastAPI, Postgres, pgvector, Groq, React, TypeScript
 
-# About Me
+<br>
 
-- 🎓 Final-year B.Tech in AI & Data Science at KL University, Hyderabad
-- 🔬 Research Intern at IIIT Hyderabad (iHUB DATA)
-- ☁️ AWS Certified Developer – Associate & AWS Certified Cloud Practitioner
-- 🛠️ I enjoy understanding how systems work under the hood by building them from scratch
-- 🎯 Currently seeking AI Engineer opportunities
+<a href="https://github.com/Abiram116/UpWise"><img src="assets/upwise.webp" width="100%" alt="UpWise on Windows and on two phones: one video to start now, and a library of saved links"></a>
 
----
+**UpWise** reads the videos and articles you save, says what each one teaches and how long it really takes, and reminds you at the hours you follow through. One app for Windows and Android, all of it mine.
 
-# 🏅 Certifications
+[Code](https://github.com/Abiram116/UpWise) · Tauri, Rust, React, Kotlin, Supabase, Groq
 
-<div align="center">
+<br>
 
-<!-- AWS Developer Associate — commented out for now
-<a href="https://www.credly.com/badges/88c9abf6-b877-4149-a5de-5b063144e366">
-  <img src="https://images.credly.com/size/160x160/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png"
-       width="130"
-       alt="AWS Developer Associate"/>
-</a>
--->
+<a href="https://github.com/Abiram116/Legion-Telemetry"><img src="assets/legion-vitals.webp" width="100%" alt="The Legion Vitals dashboard: temperatures, fan speeds, processes and network traffic"></a>
 
-<a href="https://www.credly.com/badges/aff90264-6f61-494a-b620-d7017c7754ee">
-  <img src="https://images.credly.com/size/160x160/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png"
-       width="130"
-       alt="AWS Cloud Practitioner"/>
-</a>
+**Legion Vitals** watches my laptop's temperatures without using up the laptop. It never wakes a sleeping graphics card just to measure it. There's no AI in this one, and it starts with my laptop every day.
 
-&nbsp;&nbsp;&nbsp;&nbsp;
+[Code](https://github.com/Abiram116/Legion-Telemetry) · C#, WinForms, Rust, ratatui, NVML
 
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/Abiram-5681/5D89296CB53B360C?sharingId=63E392C17B2C8A8A">
-  <img src="https://img.shields.io/badge/Microsoft_Certified-Azure_AI_Fundamentals-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"
-       alt="Microsoft Certified: Azure AI Fundamentals"/>
-</a>
+<br>
 
-<br><br>
+<a href="https://abiram116.github.io/play/"><img src="assets/games.webp" width="100%" alt="Two of my games: Grave Dash, and Sky Rush, a plane flying low over the sea"></a>
 
-*Click a certification to verify it.*
+**Grave Dash** is the game I'm making in Godot. I wrote a bot that plays whole runs to check the difficulty. Before it I made Sky Rush, a flying game.
 
-</div>
+[Watch the trailer](https://abiram116.github.io/play/)
 
----
+<details>
+<summary><b>More projects</b></summary>
+<br>
 
-# 🚀 Featured Projects
+- [**Jignasa**](https://github.com/Abiram116/Jignasa): a research assistant that runs entirely on your own machine. FastAPI, React, FAISS, Ollama.
+- [**My portfolio**](https://github.com/Abiram116/Abiram116.github.io): thousands of 3D tiles lit by one sun, with no framework. TypeScript, Three.js.
+- [**LinSolverX**](https://github.com/Abiram116/LinSolverX): finds the shortest and fastest routes across Hyderabad. Made by two of us. Django, OpenStreetMap.
+- [**Recipeasy**](https://github.com/Abiram116/Recipeasy): recipes, with a calendar to plan your meals. Made by two of us. Django, GSAP.
+- [**Digit reader**](https://github.com/Abiram116/Handwritten-Digit-Recognition): give it a picture of a handwritten number and it reads it. Django, TensorFlow.
 
-## 🔍 [Jignasa](https://github.com/Abiram116/Jignasa)
+</details>
 
-Local-first RAG document assistant with a ReAct tool-calling agent and four adaptive search modes.
+## What I work with
 
-**FastAPI • React/TypeScript • LangChain • FAISS • Ollama • Docling • RAGAS**
+<picture><source media="(max-width: 640px)" srcset="assets/tools-phone.svg"><img src="assets/tools.svg" width="100%" alt="AI: Python, PyTorch, TensorFlow, FAISS, pgvector, Ollama, Claude Code. Web and servers: FastAPI, Django, TypeScript, React, Postgres, Supabase, Docker. Phones, desktops and games: Kotlin, React Native, Tauri, Rust, C#, Godot, Three.js."></picture>
 
-- Offline RAG pipeline powered by Ollama and FAISS
-- ReAct agent supporting Chat, Knowledge, Web, and Hybrid search
-- SSE streaming, persistent memory, response caching, prompt-injection guardrails, rate limiting, and installable as a PWA
+## Where I've been
 
----
+- **AI Engineer intern**, Omaha Technologies. Remote, October 2026 to March 2027.
+- **Research intern, deep learning**, IIIT-H iHUB DATA. Hyderabad, August to October 2025.
+- **B.Tech in AI and Data Science**, KL University. Hyderabad, 2023 to 2027.
 
-## 📱 [SpaceLearn](https://github.com/Abiram116/SpaceLearn)
+**Certified:** Azure AI Apps and Agents Developer Associate · [Azure AI Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/Abiram-5681/5D89296CB53B360C?sharingId=63E392C17B2C8A8A) · [AWS Cloud Practitioner](https://www.credly.com/badges/aff90264-6f61-494a-b620-d7017c7754ee)
 
-Cross-platform student productivity application with AI-powered learning tools.
+## My year on GitHub
 
-**React Native • Supabase • LLM APIs**
-
-- AI chat assistant, assignment generation, and learning companion
-- Authentication and cloud storage using Supabase
-- Built to explore production integration of LLM APIs in a mobile application
-
----
-
-## 📈 [LinSolverX](https://github.com/Abiram116/LinSolverX)
-
-Interactive Operations Research solver built with Django.
-
-**Django • Python • SQLite**
-
-- Solves Simplex, Graphical, and Transportation problems
-- Generates complete step-by-step solutions instead of only final answers
-- Translates classroom algorithms into an interactive web application
-
----
-
-## ✍️ [Handwritten Digit Recognition](https://github.com/Abiram116/Handwritten-Digit-Recognition)
-
-CNN-powered handwritten digit recognition system deployed through Django.
-
-**Python • TensorFlow • Django**
-
-- Trained on the MNIST dataset using a convolutional neural network
-- Interactive HTML canvas for real-time handwritten digit prediction
-- Covers the complete ML workflow from training to deployment
-
----
-
-## 🎨 [Image Colorization](https://github.com/nandhithr6/Image-Colorization)
-
-Deep-learning model for automatic image colorization.
-
-**TensorFlow • Keras • OpenCV**
-
-- U-Net with autoencoder architecture for grayscale image colorization
-- CUDA-accelerated training pipeline
-- End-to-end computer vision workflow including dataset preparation, model design, training, and evaluation
-
----
-
-## 🍽️ [Recipeasy](https://github.com/Abiram116/Recipeasy)
-
-Full-stack recipe management platform.
-
-**Django • PostgreSQL • Render**
-
-- Google OAuth authentication
-- Weekly meal-planning calendar
-- Responsive UI enhanced with GSAP animations
-
----
-
-# 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,react,aws,docker,git,sqlite&perline=6"/>
-
-<br><br>
-
-**LLMs • RAG • Ollama**
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abiram116&theme=tokyo-night&hide_border=true&bg_color=00000000" width="100%"/>
-
-</div>
-
----
-
-# 📫 Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sree-abiram-mandava-86b5a528b/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sreeabirammandava@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1a1a2e?style=for-the-badge&logo=github&logoColor=white)](https://abiram116.github.io/)
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,100:1a1a2e&height=100&section=footer" width="100%"/>
-
-</div>
+<img src="assets/year.svg" width="100%" alt="My contributions over the last year, one 3D block for each day">
