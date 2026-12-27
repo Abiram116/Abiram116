@@ -2,9 +2,9 @@
 
 Give me a real problem and I'll build all of it: the AI, the server behind it, and the app on your phone or laptop. I'm open to AI, full-stack and forward deployed roles in 2027.
 
-<a href="https://abiram116.github.io"><img src="assets/portfolio.svg" height="36" alt="See my portfolio"></a>&nbsp;
-<a href="https://www.linkedin.com/in/sree-abiram-mandava-86b5a528b/"><img src="assets/linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp;
-<a href="mailto:sreeabirammandava@gmail.com"><img src="assets/email.svg" height="36" alt="Email me"></a>
+<a href="https://abiram116.github.io"><img src="assets/portfolio.svg" height="32" alt="See my portfolio"></a>&nbsp;
+<a href="https://www.linkedin.com/in/sree-abiram-mandava-86b5a528b/"><img src="assets/linkedin.svg" height="32" alt="LinkedIn"></a>&nbsp;
+<a href="mailto:sreeabirammandava@gmail.com"><img src="assets/email.svg" height="32" alt="Email me"></a>
 
 ## What I've built
 
